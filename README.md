@@ -75,37 +75,37 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ## OBSERVATION TABLE
 
-**Input voltage Vin = ______ V      Frequency f = ______ Hz      Null voltage = ______ V**
+**Input voltage Vin = 10 V      Frequency f = 1000 Hz      Null voltage = 0.002 V**
 
 ### A. Positive displacement of core
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 1 | 1 | 0.011 |
+| 2 | 2 | 0.021 |
+| 3 | 3 | 0.032 |
+| 4 | 4 | 0.042 |
+| 5 | 5 | 0.053 |
+| 6 | 6 | 0.063 |
+| 7 | 7 | 0.074 |
+| 8 | 8 | 0.083 |
+| 9 | 9 | 0.092 |
+| 10 | 10 | 0.099 |
 
 ### B. Negative displacement of core
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 1 | -1 | -0.009 |
+| 2 | -2 | -0.019 |
+| 3 | -3 | -0.029 |
+| 4 | -4 | -0.039 |
+| 5 | -5 | -0.049 |
+| 6 | -6 | -0.059 |
+| 7 | -7 | -0.068 |
+| 8 | -8 | -0.078 |
+| 9 | -9 | -0.087 |
+| 10 | -10 | -0.095 |
 
 ## FORMULA
 
