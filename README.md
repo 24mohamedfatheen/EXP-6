@@ -2,7 +2,7 @@
 
 | **Name:** |Mohamed Fatheen | **Reg. No.:** |26006890 |
 |---|---|---|---|
-| **Date:** | 4/12/2026| **Batch / Section:** | |
+| **Date:** | 4/12/2026| **Batch / Section:** |26ODJ102 |
 
 ---
 
@@ -117,8 +117,9 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 ## MODEL GRAPH
 
 ### Displacement vs output voltage (positive and negative directions)
+<img width="1506" height="1024" alt="image" src="https://github.com/user-attachments/assets/8333aba4-f000-440f-92d4-5813aeeaff67" />
+<img width="1584" height="1234" alt="image" src="https://github.com/user-attachments/assets/855eaacf-1e5a-4d3d-a5a3-470620f87c6f" />
 
-*[ Paste / draw the displacement vs output voltage graph here ]*
 
 **Figure 4:** LVDT characteristics
 
